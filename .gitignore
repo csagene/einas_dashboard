@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Builds
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Pacote de implantação gerado (npm run deploy:linux) e runtime em cache
+deploy/
+.cache-runtime/
+
+# Configurações locais com credenciais
+.env
+*.env
+!*.env.example
+!*.env.exemplo
+
+# Logs e temporários
+logs/
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,16 @@
+{
+  "name": "inas-payment-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "INAS, IP — Sistema de Monitoria de Pagamentos",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "deploy:pack": "node gerar-deploy.mjs",
+    "deploy:build": "npm --prefix client run build && npm --prefix server run build && node gerar-deploy.mjs",
+    "deploy:linux": "node baixar-node-linux.mjs && npm --prefix client run build && npm --prefix server run build && node gerar-deploy.mjs",
+    "start": "npm --prefix server run start"
+  }
+}
